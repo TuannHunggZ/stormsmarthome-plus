@@ -15,3 +15,12 @@ scrape_configs:
 
     static_configs:
       - targets: ["storm-exporter:8082"]
+
+  - job_name: 'vm'
+    static_configs:
+      - targets:
+          - '172.22.233.34:9100'
+
+  - job_name: 'redis'
+    static_configs:
+      - targets: ['redis-exporter:9121']
